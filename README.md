@@ -58,7 +58,7 @@ Use the D-pad to move the cursor, **Circle** to confirm, and **Cross (×)** to c
 
 ## Chapter 1 fax hints
 
-The Chapter 1 fax puzzles are unusual in how much they rely on knowledge of Japanese landmarks, place names, and wordplay, so the translation keeps the original clues to preserve the detectives’ line of reasoning. If that background is unfamiliar, open the offline [Chapter 1 Fax Hint Guide](cross-tantei-fax-hints.html) in your browser and reveal one hint at a time until you have enough to make the deduction yourself.
+The Chapter 1 fax deductions are unique in how much they rely on knowledge of Japanese landmarks, place names, and wordplay, so the translation keeps the original clues to preserve the detectives’ line of reasoning. If that background is unfamiliar, open the offline [Chapter 1 Fax Hint Guide](cross-tantei-fax-hints.html) in your browser and reveal one hint at a time until you have enough to make the deduction yourself.
 
 ## Report a problem
 
