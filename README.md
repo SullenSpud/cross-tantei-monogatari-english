@@ -2,6 +2,42 @@
 
 Play the two-disc Japanese PlayStation detective adventure in English. The translation covers the seven chapters, including dialogue, investigation menus, character profiles and text-entry deductions. Selected maps and clues have English lettering or captions. The opening and ending credits are presented in English, and the original Japanese voice recordings accompany the translated text.
 
+## Screenshots
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/1.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/1.jpg" width="48%" alt="Ken asks when Mirei's photo shoot will finish."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/2.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/2.jpg" width="48%" alt="Tomoko holds up her shopping bags for Ken."></a>
+</p>
+
+<details>
+<summary>View 9 more screenshots</summary>
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/3.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/3.jpg" width="48%" alt="Ken reacts to a young man on a wooded path."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/4_a.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/4_a.jpg" width="48%" alt="A student explains the school rules at the gate."></a>
+</p>
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/4_b.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/4_b.jpg" width="48%" alt="Tomoko asks her sister to skip the coffee."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/5.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/5.jpg" width="48%" alt="An English letter selector lets the player enter the culprit's name."></a>
+</p>
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/6.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/6.jpg" width="48%" alt="Two women discuss the guests they usually get."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/7.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/7.jpg" width="48%" alt="Two men by the water discuss a reporter's pursuit of a scoop."></a>
+</p>
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/8.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/8.jpg" width="48%" alt="Miki asks what a detective's job is."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/9.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/9.jpg" width="48%" alt="Ken reacts to a driver's license photo."></a>
+</p>
+
+<p>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/10.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/10.jpg" width="48%" alt="A man in a red cap demands to hear what Ken just said."></a>
+</p>
+
+</details>
+
 ## What you need
 
 Download the **English patch ZIP** attached to this project's GitHub release and extract it to an empty folder. GitHub's automatic source-code download contains the repository files. The two `.xdelta` files are in the attached patch ZIP.
