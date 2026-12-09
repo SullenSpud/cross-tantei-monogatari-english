@@ -1,0 +1,17 @@
+# Public documentation and packaging sources only.
+*
+!.gitignore
+!README.md
+!images/
+!images/controls-en.png
+!CREDITS.md
+!CHANGELOG.md
+!cross-tantei-fax-hints.html
+!KNOWN-ISSUES.md
+!SHA256SUMS.txt
+!PACKAGING.md
+!tools/
+!tools/package_release.py
+!releases/
+!releases/v*.md
+!releases/v*.json
