@@ -10,7 +10,7 @@ Play the two-disc Japanese PlayStation detective adventure in English. The trans
 </p>
 
 <details>
-<summary>View 9 more screenshots</summary>
+<summary>View 10 more screenshots</summary>
 
 <p>
   <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/3.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/3.jpg" width="48%" alt="Ken reacts to a young man on a wooded path."></a>
@@ -34,6 +34,7 @@ Play the two-disc Japanese PlayStation detective adventure in English. The trans
 
 <p>
   <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/10.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/10.jpg" width="48%" alt="A man in a red cap demands to hear what Ken just said."></a>
+  <a href="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/11.png"><img src="https://raw.githubusercontent.com/SullenSpud/cross-tantei-monogatari-english/main/images/screenshots/previews/11.jpg" width="48%" alt="Ken grimaces at the taste of a vending-machine drink."></a>
 </p>
 
 </details>
