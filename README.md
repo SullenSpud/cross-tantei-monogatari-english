@@ -102,6 +102,8 @@ Open an issue in this project's GitHub **Issues** tab. Include the translation v
 
 See [known issues](KNOWN-ISSUES.md), [credits](CREDITS.md) and the [changelog](CHANGELOG.md).
 
+Enjoyed playing *Cross Tantei Monogatari* in English? [Buy SullenSpud a coffee ☕](https://ko-fi.com/sullenspud)
+
 ## Unofficial fan translation
 
 This is an independent fan translation, unaffiliated with WorkJam, Sony or the game's rights holders. The original game, characters, recordings and artwork belong to their respective owners. The distributed patches require separately obtained original discs.
