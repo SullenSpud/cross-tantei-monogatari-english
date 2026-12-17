@@ -81,10 +81,6 @@ Disc2-English.cue
 Disc2-English.bin
 ```
 
-## Play in DuckStation
-
-In desktop DuckStation, choose **System → Start File** and open `Cross-Tantei-English.m3u`. Play from Disc 1. When the game asks for the next disc, keep the session running, choose **System → Change Disc**, then select Disc 2 in the playlist. Some versions show the disc entries under **From Playlist**. If only a file browser is available, choose `Disc2-English.cue`. Return to the game and confirm its prompt if needed. Use the same M3U the next time you start the game. [DuckStation](https://github.com/stenzek/duckstation)
-
 ## Game controls
 
 Use the D-pad to move the cursor, **Circle** to confirm, and **Cross (×)** to cancel. Press **L2** to reread earlier dialogue, **Triangle** to view character profiles, or **Square** to open the floor plan.
